@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims that increased new-media screen time is meaningfully linked to higher depressive symptoms and suicide-related outcomes among adolescents, whereas Paper B claims there is little evidence of a substantial or practically meaningful negative association between digital-screen engagement and adolescent well-being.",
+    "conflict_type": "Methodological disagreement",
+    "explanation": "The divergent conclusions stem primarily from differences in measurement techniques, study design, and analytical frameworks. Paper A relies on retrospective survey self-reports and aggregate population trends in the United States, finding notable positive associations with mental health issues. In contrast, Paper B utilizes time-use diaries alongside retrospective reports across three countries and applies preregistered confirmatory and specification-curve analyses, demonstrating that the observed associations are negligible and fall below thresholds of practical significance."
+}

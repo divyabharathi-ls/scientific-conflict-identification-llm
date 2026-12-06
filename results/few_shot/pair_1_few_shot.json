@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Whether ChatGPT is a sufficiently reliable and effective tool for text annotation tasks.",
+    "conflict_type": "Methodological disagreement",
+    "explanation": "The two studies reach differing conclusions about ChatGPT's suitability for text annotation due to differences in datasets, task designs, and comparison baselines. Paper A compares zero-shot ChatGPT against crowd-workers across multiple datasets and annotation tasks, finding that ChatGPT consistently outperforms crowd-workers in accuracy and intercoder agreement. In contrast, Paper B evaluates ChatGPT alongside open-source LLMs and compares them against supervised machine learning baselines (DistilBERT) on binary annotation tasks, finding substantial performance variability and concluding that ChatGPT is unreliable compared to supervised classifiers."
+}

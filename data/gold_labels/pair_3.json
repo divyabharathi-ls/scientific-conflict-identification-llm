@@ -1,0 +1,103 @@
+{
+  "pair_id": "pair_3",
+  "pair_topic": "Whether digital screen time is meaningfully associated with poorer adolescent mental health and well-being",
+  "paper_a": {
+    "title": "Increases in Depressive Symptoms, Suicide-Related Outcomes, and Suicide Rates Among U.S. Adolescents After 2010 and Links to Increased New Media Screen Time",
+    "authors": [
+      "Jean M. Twenge",
+      "Thomas E. Joiner",
+      "Megan L. Rogers",
+      "Gabrielle N. Martin"
+    ],
+    "year": 2018,
+    "journal": "Clinical Psychological Science",
+    "doi": "10.1177/2167702617723376",
+    "sample": "Two nationally representative U.S. adolescent surveys (grades 8–12; combined N=506,820) and U.S. suicide statistics for ages 13–18.",
+    "methodology": [
+      "Examines trends in depressive symptoms, suicide-related outcomes and suicide rates.",
+      "Tests correlations between screen activities (including electronic-device and social-media use), nonscreen activities and mental-health indicators.",
+      "Uses demographic controls and year-matched correlations with economic indicators, smartphone adoption and social-media use."
+    ],
+    "main_claim": "Adolescent depressive symptoms, suicide-related outcomes and suicide rates increased between 2010 and 2015; greater new-media screen time was associated with more mental-health problems, while greater participation in nonscreen activities was associated with fewer.",
+    "findings": [
+      "Between 2010 and 2015, the proportion with high depressive symptoms increased by 33%; those reporting at least one suicide-related outcome increased by 12%; and suicide deaths increased by 31%.",
+      "Electronic-device and social-media use were positively associated with depressive symptoms and suicide-related outcomes.",
+      "Associations between new-media use and depressive symptoms were stronger among girls than boys in some analyses.",
+      "The authors suggest that increased new-media use and decreased nonscreen activities may help account for worsening mental-health trends."
+    ],
+    "limitations": [
+      "Correlational design; causal direction cannot be established.",
+      "Repeated cross-sectional/time-lag design uses different participants in different years, so lagged within-person relationships could not be examined.",
+      "Year-level ecological correlations do not establish that screen time caused population-level mental-health trends."
+    ]
+  },
+  "paper_b": {
+    "title": "Screens, Teens, and Psychological Well-Being: Evidence From Three Time-Use-Diary Studies",
+    "authors": [
+      "Amy Orben",
+      "Andrew K. Przybylski"
+    ],
+    "year": 2019,
+    "journal": "Psychological Science",
+    "doi": "10.1177/0956797619830329",
+    "sample": "Three nationally representative datasets from Ireland, the United States and the United Kingdom; N=17,247 after data exclusions.",
+    "methodology": [
+      "Uses time-use diaries as well as retrospective self-report measures of digital engagement.",
+      "Uses Ireland and U.S. datasets for exploratory analyses and a preregistered U.K. confirmatory study.",
+      "Applies specification-curve analysis across multiple defensible analytical choices.",
+      "Prespecifies a smallest effect size of interest (SESOI) of r=.10; associations explaining less than about 1% of outcome variance are treated as too small to be practically meaningful."
+    ],
+    "main_claim": "There is little evidence for substantial negative associations between digital-screen engagement and adolescent well-being, including screen use throughout the day or before bedtime.",
+    "findings": [
+      "The abstract reports little evidence for substantial negative associations across the three datasets.",
+      "In the Irish exploratory dataset, some time-use-diary measures showed negative associations; the U.S. exploratory dataset showed limited evidence of associations.",
+      "In the U.K. confirmatory study, weekday screen time had a small negative association with well-being (median beta=-.02; partial r-squared=.001), below the prespecified SESOI.",
+      "Confirmatory results were mixed: some measures showed small negative associations, others positive associations or no association in the hypothesized direction.",
+      "Retrospective self-reports showed more consistently negative associations than time-use-diary measures.",
+      "The authors conclude that statistically significant associations were generally smaller than their threshold for practical significance."
+    ],
+    "limitations": [
+      "Time-use diaries can miss brief or concurrent technology use and may not represent typical use across multiple days.",
+      "Diary and well-being measures were not collected on the same occasion.",
+      "The study is correlational and cannot establish direction of effects.",
+      "Some confidence intervals overlapped the prespecified SESOI, so effects of that magnitude could not always be ruled out.",
+      "Broad digital engagement and well-being measures do not test every specific platform, content type or mental-health outcome."
+    ],
+    "corrigendum_note": "The uploaded PDF includes a 2019 corrigendum correcting the placement of some well-being measures across the Ireland and U.S. datasets; the corrected descriptions are reflected here."
+  },
+  "comparison": {
+    "shared_question": "Is greater adolescent digital-screen engagement associated with poorer mental health or psychological well-being?",
+    "claim_a": "Twenge et al. report positive associations between new-media screen activities and adolescent depressive symptoms and suicide-related outcomes, and suggest increased screen time may help account for worsening mental-health trends after 2010.",
+    "claim_b": "Orben and Przybylski report little evidence that screen engagement has substantial negative associations with adolescent well-being, particularly using time-use diaries and a prespecified threshold for practical significance.",
+    "conflict_type": "methodological_disagreement",
+    "secondary_characterization": "qualified_empirical_disagreement",
+    "conflict_status": "partial_empirical_tension",
+    "is_direct_contradiction": false,
+    "is_genuine_conflict": true,
+    "evidence_a": [
+      "Paper A reports that adolescents with more new-media screen time were more likely to report mental-health issues.",
+      "Paper A reports screen activities associated with higher depressive symptoms or suicide-related outcomes and several nonscreen activities associated with lower levels.",
+      "Paper A reports year-matched correlations between social-media use and depressive symptoms, suicide-related outcomes and suicide rates."
+    ],
+    "evidence_b": [
+      "Paper B's abstract reports little evidence for substantial negative associations across three national datasets.",
+      "Paper B's U.K. confirmatory analysis reports a small negative weekday screen-time association (median beta=-.02; partial r-squared=.001), below its prespecified practical-significance threshold.",
+      "Paper B finds mixed directions across time-use-diary specifications, including positive associations and null or unsupported hypothesized effects.",
+      "Paper B reports that retrospective self-reports produced more consistently negative associations than time-use-diary measures."
+    ],
+    "methodological_differences": [
+      "Paper A focuses on U.S. trends in depression, suicide-related outcomes and suicide deaths; Paper B focuses on broader adolescent psychological well-being across Ireland, the U.S. and the U.K.",
+      "Paper A uses large repeated cross-sectional survey samples and national suicide statistics; Paper B uses time-use diaries and retrospective reports, including a preregistered confirmatory study.",
+      "Paper A examines specific new-media activities; Paper B operationalizes digital engagement more broadly through diary-coded screen participation and time spent.",
+      "Paper A emphasizes statistical associations and population trends; Paper B evaluates practical importance using a prespecified SESOI of r=.10.",
+      "The papers use different outcome measures: depression and suicide-related indicators versus broader well-being measures."
+    ],
+    "interpretation": "The papers show a qualified empirical tension rather than a clean contradiction. Paper A reports associations between screen activities and adverse mental-health indicators, while Paper B finds that associations between broad screen engagement and well-being are generally small and often below a prespecified threshold for practical importance. Different measures, outcomes, populations and analytical standards help explain the difference. Neither paper establishes causation.",
+    "recommended_gold_label": "methodological_disagreement",
+    "annotation_note": "Use methodological_disagreement as the primary label, with qualified_empirical_disagreement as a secondary description. Do not label this a direct causal contradiction: Paper A's evidence is correlational and partly concerns depression and suicide-related outcomes, while Paper B examines broader well-being and practical effect sizes using different exposure measures."
+  },
+  "source_files": [
+    "Paper A(2).pdf",
+    "Paper B(2).pdf"
+  ]
+}

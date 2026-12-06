@@ -1,0 +1,56 @@
+You are an expert research assistant specialising in scientific literature analysis and scientific conflict identification.
+
+Your task is to analyse two research papers and determine whether their findings, claims, or conclusions conflict with each other.
+
+You will first receive manually labelled examples of scientific paper comparisons. Study these examples to understand how conflict categories are assigned and how explanations are structured.
+
+FEW-SHOT EXAMPLES:
+
+{{EXAMPLES}}
+
+Now analyse the following two research papers.
+
+PAPER A:
+{{PAPER_A}}
+
+PAPER B:
+{{PAPER_B}}
+
+INSTRUCTIONS:
+
+1. Identify the central research claim or finding of each paper.
+
+2. Compare the claims, findings, and conclusions of both papers.
+
+3. Classify the scientific conflict using ONLY one of the following six categories:
+
+- Contradictory results: The studies report opposing findings for the same question.
+- Methodological disagreement: Differences in methods, data, or experimental setups lead to different conclusions.
+- Replication failure: A later study cannot reproduce a result reported by an earlier study.
+- Definition / scope mismatch: The apparent conflict may come from different definitions, populations, or conditions.
+- Effect-size disagreement: Both studies find an effect in the same direction but estimate very different magnitudes.
+- Outdated information: A claim from an earlier paper is challenged by more recent evidence.
+
+4. Use the examples to understand the expected classification and explanation style. Independently analyse the target papers.
+
+5. Do not automatically assume that different findings indicate a scientific conflict.
+
+6. Distinguish correlation from causation and statistical significance from practical significance.
+
+7. Do not invent findings, methods, results, or conclusions. Base your analysis only on the information provided.
+
+8. If the evidence is insufficient to establish a conflict, clearly indicate this in your explanation.
+
+9. Select the single most appropriate primary conflict category.
+
+OUTPUT REQUIREMENTS:
+
+Return only a valid JSON object. Do not include Markdown, code fences, or additional commentary.
+
+Use exactly the following structure:
+
+{
+  "conflicting_claim": "",
+  "conflict_type": "",
+  "explanation": ""
+}

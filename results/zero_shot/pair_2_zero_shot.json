@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Whether large language models can successfully improve their outputs through intrinsic self-feedback without external feedback.",
+    "conflict_type": "Qualified empirical disagreement",
+    "explanation": "Paper A claims that iterative self-feedback improves LLM outputs across a diverse set of tasks, including mathematical reasoning, with average performance gains of approximately 20%. In contrast, Paper B finds that intrinsic self-correction without external feedback fails on reasoning benchmarks and often degrades performance. However, this disagreement is qualified by task domain and scope: Paper A notes that gains on mathematical reasoning were minimal, while Paper B explicitly restricts its negative conclusions to reasoning tasks and notes they should not be generalized to all iterative refinement tasks."
+}

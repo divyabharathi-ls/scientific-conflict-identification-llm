@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Whether digital screen time and new media engagement are substantially associated with poorer mental health and lower psychological well-being among adolescents.",
+    "conflict_type": "Methodological disagreement",
+    "explanation": "Paper A relies on large-scale cross-sectional survey data with retrospective self-report measures of screen time, finding notable positive associations between screen use and depressive symptoms and suicide-related outcomes. In contrast, Paper B employs time-use-diary measures, cross-national datasets, and preregistered specification-curve analyses, finding that associations between screen time and adolescent well-being are statistically tiny or practically negligible. The discrepancy in their conclusions stems from differing measurement tools (retrospective self-reports versus time-use diaries) and analytical approaches."
+}

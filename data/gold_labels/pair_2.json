@@ -1,0 +1,154 @@
+{
+  "pair_id": "pair_2",
+  "pair_topic": "Whether LLMs can improve outputs through self-feedback and self-correction",
+  "paper_a": {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": [
+      "Aman Madaan",
+      "Niket Tandon",
+      "Prakhar Gupta",
+      "Skyler Hallinan",
+      "Luyu Gao",
+      "Sarah Wiegreffe",
+      "Uri Alon",
+      "Nouha Dziri",
+      "Shrimai Prabhumoye",
+      "Yiming Yang",
+      "Shashank Gupta",
+      "Bodhisattwa Prasad Majumder",
+      "Katherine Hermann",
+      "Sean Welleck",
+      "Amir Yazdanbakhsh",
+      "Peter Clark"
+    ],
+    "year": 2023,
+    "identifier": "arXiv:2303.17651v2",
+    "version_date": "25 May 2023",
+    "approach": "SELF-REFINE uses the same LLM to generate an initial output, provide specific feedback, and iteratively refine the output. It does not require additional model training.",
+    "methodology": {
+      "tasks": [
+        "Dialogue response generation",
+        "Code optimization",
+        "Code readability improvement",
+        "Mathematical reasoning",
+        "Sentiment reversal",
+        "Acronym generation",
+        "Constrained generation"
+      ],
+      "models": [
+        "GPT-3.5 (text-davinci-003)",
+        "ChatGPT (gpt-3.5-turbo)",
+        "GPT-4",
+        "Codex for code-related tasks"
+      ],
+      "maximum_iterations": 4,
+      "metrics": [
+        "Task-specific automatic metrics",
+        "Blind human A/B preference evaluation",
+        "GPT-4 preference as an additional proxy"
+      ]
+    },
+    "main_claim": "SELF-REFINE improves outputs compared with conventional one-step generation across the seven evaluated tasks.",
+    "findings": [
+      "The abstract reports approximately 20 percentage points average improvement in task performance.",
+      "For GPT-4 dialogue response generation, preference increased from 25.4 to 74.6, an absolute gain of 49.2 points.",
+      "For GPT-4 code optimization, the score increased from 27.3 to 36.0, an absolute gain of 8.7 points.",
+      "For GPT-4 mathematical reasoning, the score increased only from 92.9 to 93.1, a gain of 0.2 points.",
+      "Specific, actionable feedback performed better than generic feedback or refinement without feedback in the reported ablations."
+    ],
+    "qualifications": [
+      "Improvements vary considerably by task and are very small for mathematical reasoning in the main results.",
+      "The authors report that ChatGPT feedback judged 94% of evaluated math responses as 'everything looks good', illustrating difficulty detecting subtle reasoning errors.",
+      "External oracle feedback produced larger math-reasoning gains in an additional experiment.",
+      "For multi-aspect tasks such as acronym generation, quality could fluctuate between iterations."
+    ]
+  },
+  "paper_b": {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": [
+      "Jie Huang",
+      "Xinyun Chen",
+      "Swaroop Mishra",
+      "Huaixiu Steven Zheng",
+      "Adams Wei Yu",
+      "Xinying Song",
+      "Denny Zhou"
+    ],
+    "year": 2024,
+    "venue": "International Conference on Learning Representations (ICLR 2024)",
+    "identifier": "arXiv:2310.01798v2",
+    "version_date": "14 March 2024",
+    "approach": "Evaluates intrinsic self-correction: an LLM attempts to assess and correct its own answer using its internal capabilities, without external or human feedback.",
+    "methodology": {
+      "benchmarks": [
+        "GSM8K",
+        "CommonSenseQA",
+        "HotpotQA"
+      ],
+      "models": [
+        "GPT-3.5-Turbo",
+        "GPT-4",
+        "GPT-4-Turbo",
+        "Llama-2-70b-chat"
+      ],
+      "procedure": "The model answers, reviews its answer and provides feedback, then answers again using that feedback; up to two self-correction rounds.",
+      "additional_analyses": [
+        "Oracle-label versus intrinsic self-correction",
+        "Multi-agent debate versus self-consistency at comparable response counts",
+        "Effects of initial prompt design"
+      ]
+    },
+    "main_claim": "Current LLMs struggle to improve reasoning through intrinsic self-correction without external feedback; performance often decreases.",
+    "findings": [
+      "In the main intrinsic self-correction comparison, GPT-3.5 and GPT-4 accuracy decreased across GSM8K, CommonSenseQA and HotpotQA.",
+      "GPT-3.5 GSM8K accuracy changed from 75.9 with standard prompting to 75.1 after one self-correction round and 74.7 after two rounds.",
+      "GPT-4 GSM8K accuracy changed from 95.5 with standard prompting to 91.5 after one round and 89.0 after two rounds.",
+      "Oracle correctness labels can improve self-correction results, but the authors argue that this does not demonstrate intrinsic self-correction.",
+      "The authors argue that apparent gains can result from missing instructions in the initial prompt being supplied later in the feedback prompt.",
+      "In their constrained-generation analysis of Madaan et al., adding an explicit instruction to include all concepts in the initial prompt yielded 81.8, compared with 75.1 for the self-correction condition reported in Table 8."
+    ],
+    "qualifications": [
+      "The central conclusion concerns intrinsic self-correction in reasoning, not every form of iterative generation or refinement.",
+      "The paper distinguishes internal feedback from external feedback supplied by humans, other models, tools or knowledge sources.",
+      "The authors state that valid external feedback, such as code execution results or tool-based verification, can help models correct outputs.",
+      "Some model evaluations use sampled subsets to reduce cost; the paper notes the small HotpotQA sample in a related analysis."
+    ]
+  },
+  "comparison": {
+    "shared_question": "Can an LLM improve an initial answer or generated output by reviewing it, producing feedback and revising it?",
+    "claim_a": "Madaan et al. report that SELF-REFINE improves performance over one-step generation across seven diverse tasks.",
+    "claim_b": "Huang et al. find that intrinsic self-correction is unreliable for reasoning and can reduce accuracy. They also challenge the interpretation of some SELF-REFINE gains, arguing that a better initial prompt can outperform the self-correction setup in their constrained-generation analysis.",
+    "conflict_type": "methodological_disagreement",
+    "secondary_characterization": "qualified_empirical_disagreement",
+    "conflict_status": "partial_overlap_with_direct_methodological_challenge",
+    "is_direct_contradiction": false,
+    "is_genuine_conflict": true,
+    "evidence_a": [
+      "Paper A's abstract reports approximately 20 percentage points average improvement over one-step generation across seven tasks.",
+      "Paper A's Table 1 reports gains for most task-model combinations, including GPT-4 constrained generation increasing from 15.0 to 45.0 and GPT-4 dialogue response preference increasing from 25.4 to 74.6.",
+      "Paper A's Table 1 reports only a 0.2-point GPT-4 gain for mathematical reasoning, showing that the effect is not uniform.",
+      "Paper A reports that actionable feedback matters and that external oracle feedback can further improve mathematical reasoning."
+    ],
+    "evidence_b": [
+      "Paper B's abstract states that LLMs struggle to self-correct reasoning without external feedback and may perform worse after self-correction.",
+      "Paper B's Table 3 reports GPT-3.5 GSM8K accuracy decreasing from 75.9 to 74.7 after two intrinsic self-correction rounds.",
+      "Paper B's Table 3 reports GPT-4 GSM8K accuracy decreasing from 95.5 to 89.0 after two intrinsic self-correction rounds.",
+      "Paper B's Table 1 explicitly identifies SELF-REFINE (Madaan et al., 2023) as having a sub-optimal prompt-design issue.",
+      "Paper B's Table 8 reports 81.8 for its improved standard prompt on constrained generation, compared with 75.1 for the self-correction condition."
+    ],
+    "methodological_differences": [
+      "Paper A evaluates seven generation and transformation tasks; Paper B focuses primarily on reasoning benchmarks and intrinsic self-correction.",
+      "Paper A's SELF-REFINE uses task-specific prompts and few-shot examples to elicit specific, actionable feedback. Paper B asks whether a model can recognize and correct its own reasoning errors without external correctness feedback.",
+      "Paper A uses task-specific metrics, human preferences and GPT-4 preference; Paper B emphasizes benchmark accuracy and controlled comparisons.",
+      "Paper B argues that some apparent improvements can arise because feedback prompts supply task instructions missing from the initial prompt.",
+      "Paper A permits task-specific stopping criteria and separately reports benefits from external oracle feedback; Paper B distinguishes oracle-guided correction from intrinsic self-correction."
+    ],
+    "interpretation": "The papers are in tension but do not make universally contradictory claims. SELF-REFINE reports improvements across a broad set of generation tasks, while Huang et al. show that intrinsic self-correction is unreliable for reasoning and directly question the prompt design and interpretation of some SELF-REFINE results. The difference is partly explained by task scope, feedback definition, prompt design and evaluation methodology.",
+    "recommended_gold_label": "methodological_disagreement",
+    "annotation_note": "Treat this pair as a genuine but qualified methodological disagreement. There is a direct challenge to the interpretation of SELF-REFINE's constrained-generation result and a broader disagreement about the reliability of self-correction. Do not label it as a universal contradiction: Paper B's conclusion is specifically about intrinsic self-correction in reasoning, and it acknowledges that external feedback can support correction."
+  },
+  "source_files": [
+    "Paper A(1).pdf",
+    "Paper B(1).pdf"
+  ]
+}

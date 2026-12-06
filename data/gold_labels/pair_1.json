@@ -1,0 +1,120 @@
+{
+    "pair_id": "pair_1",
+    "pair_topic": "Reliability and effectiveness of large language models for text annotation",
+    "paper_a": {
+      "title": "ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks",
+      "authors": [
+        "Fabrizio Gilardi",
+        "Meysam Alizadeh",
+        "Maël Kubli"
+      ],
+      "year": 2023,
+      "venue": "Proceedings of the National Academy of Sciences (PNAS)",
+      "doi": "10.1073/pnas.2305016120",
+      "approach": "GPT-3.5-turbo zero-shot annotation at temperatures 1.0 and 0.2",
+      "dataset": {
+        "total_sample_size": 6183,
+        "description": "Four datasets of tweets and news articles, including 2020–2021 content-moderation tweets and news articles, US Congress tweets from 2017–2022, and a 2023 content-moderation tweet sample.",
+        "tasks": [
+          "relevance",
+          "stance",
+          "topic identification",
+          "frame detection"
+        ],
+        "comparators": [
+          "trained research assistants",
+          "Amazon Mechanical Turk crowd-workers"
+        ]
+      },
+      "findings": [
+        "ChatGPT's zero-shot accuracy exceeded MTurk's by approximately 25 percentage points on average across the four datasets.",
+        "Average intercoder agreement was 91% for ChatGPT at temperature 1.0 and 97% at temperature 0.2, compared with 56% for MTurk and 79% for trained annotators.",
+        "The reported cost was less than USD 0.003 per annotation, approximately thirty times cheaper than MTurk."
+      ],
+      "qualifications": [
+        "ChatGPT achieved 59% accuracy on the relevance task in the 2023 tweet dataset.",
+        "The authors note that prompt quality and the availability of examples matter.",
+        "The findings are specific to the tested model, datasets and annotation tasks."
+      ]
+    },
+    "paper_b": {
+      "title": "Are Chatbots Reliable Text Annotators? Sometimes",
+      "authors": [
+        "Ross Deans Kristensen-McLachlan",
+        "Miceal Canavan",
+        "Márton Kardos",
+        "Mia Jacobsen",
+        "Lene Aarøe"
+      ],
+      "year": 2025,
+      "version": "arXiv:2311.05769v2, dated 25 February 2025; paper dated 26 February 2025",
+      "venue": "arXiv preprint",
+      "approach": "Comparison of closed- and open-source LLMs using zero-shot and few-shot learning, generic and custom prompts, and supervised classifiers.",
+      "dataset": {
+        "description": "Tweets from approximately 360 US news-media organisations collected between January 2021 and January 2023.",
+        "human_labelled_sample_size": "1,000 tweets for each of two binary tasks; a fixed test sample of 200 tweets per task was used for LLM-based models.",
+        "tasks": [
+          "political versus non-political content",
+          "exemplar versus non-exemplar content"
+        ],
+        "models": [
+          "GPT-3.5-turbo",
+          "GPT-4",
+          "FLAN-T5-XXL",
+          "Llama-3.1-8B",
+          "StableBeluga2-13B",
+          "all-MiniLM-L6",
+          "bge-large-en",
+          "supervised GloVe classifier",
+          "supervised DistilBERT classifier"
+        ],
+        "human_annotation": "Three research assistants annotated the tweets, with disagreements resolved by an expert coder. Intercoder reliability before resolution was alpha=0.86 for political content and alpha=0.84 for exemplar content."
+      },
+      "findings": [
+        "The supervised DistilBERT classifier achieved the strongest and most consistent performance overall.",
+        "GPT-4 matched DistilBERT on the political-content task.",
+        "LLM performance varied substantially across tasks, models and prompting procedures.",
+        "GPT-4 recall was as low as 0.1 for exemplar classification under zero-shot generic prompting.",
+        "Custom prompts and few-shot examples sometimes improved performance, but the effects were inconsistent."
+      ],
+      "limitations": [
+        "The study uses one English-language dataset and two binary classification tasks.",
+        "The LLMs were not fine-tuned.",
+        "The authors caution against assuming that performance generalizes to other datasets or annotation settings."
+      ]
+    },
+    "comparison": {
+      "shared_question": "How effectively and reliably can large language models perform text-annotation tasks?",
+      "claim_a": "For the tasks and datasets evaluated by Gilardi et al., zero-shot ChatGPT outperformed MTurk crowd-workers on average and showed high intercoder agreement.",
+      "claim_b": "For the tasks and dataset evaluated by Kristensen-McLachlan et al., LLM performance was variable, and supervised DistilBERT generally performed better and more consistently.",
+      "conflict_type": "methodological_disagreement",
+      "secondary_characterization": "scope_mismatch",
+      "conflict_status": "qualified_disagreement_not_a_direct_empirical_contradiction",
+      "is_direct_contradiction": false,
+      "is_genuine_conflict": false,
+      "evidence_a": [
+        "Paper A reports that ChatGPT's zero-shot accuracy exceeded MTurk's by approximately 25 percentage points on average across four datasets.",
+        "Paper A reports average intercoder agreement of 91% for ChatGPT at temperature 1.0 and 97% at temperature 0.2, compared with 56% for MTurk and 79% for trained annotators.",
+      "Paper A reports annotation costs below USD 0.003 per annotation."
+    ],
+    "evidence_b": [
+      "Paper B reports that DistilBERT had the highest overall performance, matched only by GPT-4 on the political-content task.",
+      "Paper B reports substantial and sometimes unpredictable variation in LLM performance across tasks and prompting conditions.",
+      "Paper B reports GPT-4 recall as low as 0.1 for exemplar classification under zero-shot generic prompting."
+    ],
+    "reasons_for_different_findings": [
+      "The papers use different datasets and sampling frames.",
+      "Paper A evaluates relevance, stance, topics and frames; Paper B evaluates political-content and exemplar binary classification.",
+      "Paper A compares ChatGPT with MTurk workers and trained annotators; Paper B compares LLMs with supervised classifiers and does not directly compare against MTurk.",
+      "Paper A evaluates GPT-3.5-turbo; Paper B evaluates GPT-3.5-turbo, GPT-4 and several open-source models.",
+      "The prompting and evaluation setups differ."
+    ],
+    "interpretation": "The studies provide different, context-dependent assessments of LLM annotation performance. They should not be represented as directly opposing results on the same benchmark. Paper A supports ChatGPT as a cost-effective alternative to MTurk for its tested tasks, while Paper B shows that LLM performance can be brittle and that supervised DistilBERT can be more reliable for its tested tasks.",
+    "recommended_gold_label": "methodological_disagreement",
+    "annotation_note": "Treat this pair as a qualified methodological disagreement with substantial scope mismatch, not as a confirmed direct contradiction. If the task schema requires a binary genuine-conflict field, is_genuine_conflict is false."
+  },
+  "source_files": [
+    "paper A.pdf",
+    "paper B.pdf"
+  ]
+}

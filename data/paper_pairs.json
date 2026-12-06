@@ -1,0 +1,135 @@
+{
+  "pair_1": {
+    "paper_A": {
+      "title": "ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks",
+      "authors": "Fabrizio Gilardi, Meysam Alizadeh, and Maël Kubli",
+      "year": 2023,
+      "venue": "Proceedings of the National Academy of Sciences (PNAS)",
+      "doi": "10.1073/pnas.2305016120",
+      "abstract": "Many NLP applications require manual text annotations for a variety of tasks, notably to train classifiers or evaluate the performance of unsupervised models. Depending on the size and degree of complexity, the tasks may be conducted by crowd-workers on platforms such as MTurk as well as trained annotators, such as research assistants. Using four samples of tweets and news articles (n = 6,183), we show that ChatGPT outperforms crowd-workers for several annotation tasks, including relevance, stance, topics, and frame detection. Across the four datasets, the zero-shot accuracy of ChatGPT exceeds that of crowd-workers by about 25 percentage points on average, while ChatGPT’s intercoder agreement exceeds that of both crowd-workers and trained annotators for all tasks. Moreover, the per-annotation cost of ChatGPT is less than $0.003—about thirty times cheaper than MTurk. These results demonstrate the potential of large language models to drastically increase the efficiency of text classification.",
+      "additional_information": {
+        "methodology": "The study uses four datasets of tweets and news articles (total n=6,183). The annotation tasks include relevance, stance, topic identification, and frame detection. ChatGPT (gpt-3.5-turbo) is compared with trained research assistants and Amazon Mechanical Turk crowd-workers using the same task instructions/codebooks. ChatGPT is tested in zero-shot settings at temperatures 1.0 and 0.2.",
+        "key_findings": [
+          "Across the four datasets, ChatGPT's zero-shot accuracy exceeds MTurk's by about 25 percentage points on average.",
+          "ChatGPT's intercoder agreement exceeds that of both crowd-workers and trained annotators for all tasks.",
+          "The reported cost per ChatGPT annotation is less than USD 0.003, approximately thirty times cheaper than MTurk.",
+          "The authors report that ChatGPT performs better than MTurk on most tasks, while noting that performance varies by task and dataset."
+        ],
+        "limitations_or_qualifications": [
+          "The findings concern the tested model, datasets, and annotation tasks; broader contexts require further study.",
+          "The paper notes the importance of prompt instructions and task-specific codebooks."
+        ]
+      }
+    },
+    "paper_B": {
+      "title": "Are Chatbots Reliable Text Annotators? Sometimes",
+      "authors": "Ross Deans Kristensen-McLachlan, Miceal Canavan, Márton Kardos, Mia Jacobsen, and Lene Aarøe",
+      "year": 2025,
+      "venue": "arXiv preprint, arXiv:2311.05769v2 (25 February 2025)",
+      "identifier": "arXiv:2311.05769v2",
+      "abstract": "Recent research highlights the significant potential of ChatGPT for text annotation in social science research. However, ChatGPT is a closed-source product which has major drawbacks with regards to transparency, reproducibility, cost, and data protection. Recent advances in open-source (OS) large language models (LLMs) offer an alternative without these drawbacks. Thus, it is important to evaluate the performance of OS LLMs relative to ChatGPT and standard approaches to supervised machine learning classification. We conduct a systematic comparative evaluation of the performance of a range of OS LLMs alongside ChatGPT, using both zero- and few-shot learning as well as generic and custom prompts, with results compared to supervised classification models. Using a new dataset of tweets from US news media, and focusing on simple binary text annotation tasks, we find significant variation in the performance of ChatGPT and OS models across the tasks, and that the supervised classifier using DistilBERT generally outperforms both. Given the unreliable performance of ChatGPT and the significant challenges it poses to Open Science we advise caution when using ChatGPT for substantive text annotation tasks.",
+      "additional_information": {
+        "methodology": "The paper evaluates closed- and open-source LLMs using zero-shot and few-shot learning and generic and custom prompts. It uses a new dataset of tweets from US news media and focuses on two binary annotation tasks. Results are compared with supervised classification models, including DistilBERT.",
+        "key_findings": [
+          "Performance of ChatGPT and open-source models varies substantially across the annotation tasks.",
+          "The supervised DistilBERT classifier generally outperforms the tested LLMs.",
+          "The authors advise caution when using ChatGPT for substantive text annotation tasks."
+        ],
+        "limitations_or_qualifications": [
+          "The study focuses on a new US news-media tweet dataset and two simple binary annotation tasks.",
+          "The conclusions should be interpreted within the tested data, tasks, models, and prompt settings."
+        ]
+      }
+    }
+  },
+  "pair_2": {
+    "paper_A": {
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, and Peter Clark",
+      "year": 2023,
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2023); arXiv:2303.17651v2",
+      "identifier": "arXiv:2303.17651v2",
+      "abstract": "Like humans, large language models (LLMs) do not always generate the best output on their first try. Motivated by how humans refine their written text, we introduce SELF-REFINE, an approach for improving initial outputs from LLMs through iterative feedback and refinement. The main idea is to generate an initial output using an LLM; then, the same LLM provides feedback for its output and uses it to refine itself, iteratively. SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner and the feedback provider. We evaluate SELF-REFINE across 7 diverse tasks, ranging from dialog response generation to mathematical reasoning, using state-of-the-art (GPT-3.5 and GPT-4) LLMs. Across all evaluated tasks, outputs generated with SELF-REFINE are preferred by humans and automatic metrics over those generated with the same LLM using conventional one-step generation, improving by approximately 20% absolute on average in task performance. Our work demonstrates that even state-of-the-art LLMs like GPT-4 can be further improved at test-time using our simple, standalone approach.",
+      "additional_information": {
+        "methodology": "SELF-REFINE first generates an output, then uses the same LLM to provide feedback and iteratively revise the output. The authors evaluate seven tasks, including dialogue response generation, code optimization/readability, mathematical reasoning, sentiment reversal, acronym generation, and constrained generation. Models include GPT-3.5 and GPT-4 (with other model variants for some tasks).",
+        "key_findings": [
+          "Across the evaluated tasks, outputs from SELF-REFINE are preferred by human evaluations and automatic metrics over one-step generation from the same LLM.",
+          "The abstract reports approximately 20% absolute average improvement in task performance.",
+          "The magnitude of improvement varies by task; the reported mathematical-reasoning improvement in the main GPT-4 result is very small."
+        ],
+        "limitations_or_qualifications": [
+          "The reported gains vary across tasks and evaluation measures.",
+          "The method uses iterative feedback generated by the model itself; it is not the same as correction using external or human feedback."
+        ]
+      }
+    },
+    "paper_B": {
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "authors": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, and Denny Zhou",
+      "year": 2024,
+      "venue": "International Conference on Learning Representations (ICLR 2024); arXiv:2310.01798v2",
+      "identifier": "arXiv:2310.01798v2",
+      "abstract": "Large Language Models (LLMs) have emerged as a groundbreaking technology with their unparalleled text generation capabilities across various applications. Nevertheless, concerns persist regarding the accuracy and appropriateness of their generated content. A contemporary methodology, self-correction, has been proposed as a remedy to these issues. Building upon this premise, this paper critically examines the role and efficacy of self-correction within LLMs, shedding light on its true potential and limitations. Central to our investigation is the notion of intrinsic self-correction, whereby an LLM attempts to correct its initial responses based solely on its inherent capabilities, without the crutch of external feedback. In the context of reasoning, our research indicates that LLMs struggle to self-correct their responses without external feedback, and at times, their performance even degrades after self-correction. Drawing from these insights, we offer suggestions for future research and practical applications in this field.",
+      "additional_information": {
+        "methodology": "The study examines intrinsic self-correction, defined as a model attempting to correct its initial response using its own capabilities without external feedback. It evaluates reasoning benchmarks including GSM8K, CommonSenseQA, and HotpotQA with models including GPT-3.5-Turbo, GPT-4, GPT-4-Turbo, and Llama-2-70b-chat. The procedure asks a model to answer, review its answer, provide feedback, and answer again.",
+        "key_findings": [
+          "The authors report that LLMs struggle to improve reasoning through intrinsic self-correction without external feedback, and performance can degrade.",
+          "On GSM8K, GPT-3.5 accuracy changes from 75.9 with standard prompting to 75.1 after one self-correction round and 74.7 after two rounds.",
+          "On GSM8K, GPT-4 accuracy changes from 95.5 with standard prompting to 91.5 after one round and 89.0 after two rounds.",
+          "Oracle correctness labels can improve correction, but the authors do not treat this as evidence of intrinsic self-correction."
+        ],
+        "limitations_or_qualifications": [
+          "The paper's central conclusion concerns intrinsic self-correction in reasoning without external feedback.",
+          "Its conclusion should not be generalized to all iterative refinement tasks or settings that provide external feedback."
+        ]
+      }
+    }
+  },
+  "pair_3": {
+    "paper_A": {
+      "title": "Increases in Depressive Symptoms, Suicide-Related Outcomes, and Suicide Rates Among U.S. Adolescents After 2010 and Links to Increased New Media Screen Time",
+      "authors": "Jean M. Twenge, Thomas E. Joiner, Megan L. Rogers, and Gabrielle N. Martin",
+      "year": 2018,
+      "venue": "Clinical Psychological Science, 6(1), 3–17",
+      "doi": "10.1177/2167702617723376",
+      "abstract": "In two nationally representative surveys of U.S. adolescents in grades 8 through 12 (N = 506,820) and national statistics on suicide deaths for those ages 13 to 18, adolescents’ depressive symptoms, suicide-related outcomes, and suicide rates increased between 2010 and 2015, especially among females. Adolescents who spent more time on new media (including social media and electronic devices such as smartphones) were more likely to report mental health issues, and adolescents who spent more time on nonscreen activities (in-person social interaction, sports/exercise, homework, print media, and attending religious services) were less likely. Since 2010, iGen adolescents have spent more time on new media screen activities and less time on nonscreen activities, which may account for the increases in depression and suicide. In contrast, cyclical economic factors such as unemployment and the Dow Jones Index were not linked to depressive symptoms or suicide rates when matched by year.",
+      "additional_information": {
+        "methodology": "The paper analyses two nationally representative US adolescent surveys (grades 8–12; combined N=506,820) and national suicide statistics for ages 13–18. It examines trends in depressive symptoms, suicide-related outcomes and suicide rates, and correlations between mental-health indicators and screen-based and nonscreen activities.",
+        "key_findings": [
+          "Between 2010 and 2015, high depressive symptoms increased by 33%, reports of at least one suicide-related outcome increased by 12%, and suicide deaths increased by 31%.",
+          "Greater electronic-device and social-media use was associated with more depressive symptoms and suicide-related outcomes.",
+          "Greater participation in nonscreen activities was associated with fewer mental-health problems.",
+          "Some associations between new-media use and depressive symptoms were stronger among girls."
+        ],
+        "limitations_or_qualifications": [
+          "The analyses are correlational and cannot establish causal direction.",
+          "The repeated cross-sectional/time-trend design uses different participants across survey years and does not establish within-person causal effects.",
+          "The authors describe screen time as a possible contributor to trends, not as a proven cause."
+        ]
+      }
+    },
+    "paper_B": {
+      "title": "Screens, Teens, and Psychological Well-Being: Evidence From Three Time-Use-Diary Studies",
+      "authors": "Amy Orben and Andrew K. Przybylski",
+      "year": 2019,
+      "venue": "Psychological Science, 30(5), 682–696",
+      "doi": "10.1177/0956797619830329",
+      "abstract": "The notion that digital-screen engagement decreases adolescent well-being has become a recurring feature in public, political, and scientific conversation. The current level of psychological evidence, however, is far removed from the certainty voiced by many commentators. There is little clear-cut evidence that screen time decreases adolescent well-being, and most psychological results are based on single-country, exploratory studies that rely on inaccurate but popular self-report measures of digital-screen engagement. In this study, which encompassed three nationally representative large-scale data sets from Ireland, the United States, and the United Kingdom (N = 17,247 after data exclusions) and included time-use-diary measures of digital-screen engagement, we used both exploratory and confirmatory study designs to introduce methodological and analytical improvements to a growing psychological research area. We found little evidence for substantial negative associations between digital-screen engagement—measured throughout the day or particularly before bedtime—and adolescent well-being.",
+      "additional_information": {
+        "methodology": "The study uses three nationally representative datasets from Ireland, the United States, and the United Kingdom (N=17,247 after exclusions). It includes time-use diaries and retrospective self-report measures, exploratory analyses in Ireland and the United States, a preregistered UK confirmatory study, and specification-curve analysis. The authors prespecified a smallest effect size of interest of r=.10.",
+        "key_findings": [
+          "The authors report little evidence for substantial negative associations between digital-screen engagement and adolescent well-being.",
+          "In the UK confirmatory study, weekday screen time had a small negative association with well-being (median beta=-.02; partial r-squared=.001), below the prespecified threshold for practical importance.",
+          "Results varied across measures; some associations were small and negative, while others were positive or showed no association in the hypothesized direction.",
+          "Retrospective self-reports showed more consistently negative associations than time-use-diary measures."
+        ],
+        "limitations_or_qualifications": [
+          "The study is correlational and cannot establish causal direction.",
+          "Time-use diaries may miss brief or concurrent technology use and may not capture typical use across multiple days.",
+          "Broad measures of screen engagement and well-being do not cover every platform, content type, or mental-health outcome.",
+          "The uploaded PDF includes a corrigendum correcting the placement of some Ireland and US well-being measures; the descriptions here follow the corrected version."
+        ]
+      }
+    }
+  }
+}
